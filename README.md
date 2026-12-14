@@ -12,6 +12,12 @@ El objetivo no es memorizar términos aislados ni aprender a redactar instruccio
 4. Proporcionar a una IA el contexto necesario sin perder el control de las decisiones.
 5. Revisar código y propuestas, identificar riesgos y validar resultados.
 
+### Objetivos a largo plazo
+
+1. **Dominio conceptual.** Comprender los conceptos, terminología y principios de ingeniería de software.
+2. **Comunicación técnica.** Expresar problemas, requisitos, propuestas y decisiones con precisión, tanto a una IA como a otros desarrolladores.
+3. **Criterio técnico.** Evaluar soluciones, identificar errores de razonamiento y comprender las consecuencias de las decisiones técnicas.
+
 ## Cómo está organizado
 
 | Directorio | Contenido |
